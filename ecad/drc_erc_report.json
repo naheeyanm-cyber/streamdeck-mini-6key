@@ -1,0 +1,53 @@
+{
+  "checker": "python_deterministic_precheck (kicad-cli not installed locally)",
+  "board_mm": [
+    104.0,
+    79.0,
+    1.6
+  ],
+  "layers": 4,
+  "stackup": [
+    "F.Cu (Signal/Keys)",
+    "In1.Cu (Solid GND Plane)",
+    "In2.Cu (+3V3 / VBUS_5V Power)",
+    "B.Cu (MCU/USB/Buck/FPC)"
+  ],
+  "component_count": 47,
+  "pad_count": 211,
+  "net_count": 34,
+  "track_segment_count": 233,
+  "via_count": 103,
+  "non_octilinear_segments": 0,
+  "j1_th_to_sw2_min_clearance_mm": 0.97,
+  "power_rail_trace_widths_mm": {
+    "VBUS_RAW": {
+      "min_mm": 0.6,
+      "max_mm": 0.6
+    },
+    "VBUS_5V": {
+      "min_mm": 0.4,
+      "max_mm": 0.8
+    },
+    "+3V3": {
+      "min_mm": 0.25,
+      "max_mm": 0.8
+    },
+    "BUCK_LX": {
+      "min_mm": 0.8,
+      "max_mm": 0.8
+    },
+    "LED_A": {
+      "min_mm": 0.5,
+      "max_mm": 0.5
+    },
+    "LED_K": {
+      "min_mm": 0.5,
+      "max_mm": 0.5
+    }
+  },
+  "issue_count": 0,
+  "error_count": 0,
+  "issues": [],
+  "passed": true,
+  "kicad_cli_note": "Install KiCad 8/9 (`winget install KiCad.KiCad`) to run official `kicad-cli pcb drc` and `kicad-cli sch erc`."
+}
